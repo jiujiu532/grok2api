@@ -448,7 +448,7 @@ curl http://localhost:8000/v1/chat/completions \
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=jiujiu532/grok2api&type=Date)](https://star-history.com/#jiujiu532/grok2api&Date)
+[![Star History Chart](https://star-history.dera.page/svg?repos=jiujiu532/grok2api&type=Date)](https://star-history.dera.page/#jiujiu532/grok2api&Date)
 
 ---
 
